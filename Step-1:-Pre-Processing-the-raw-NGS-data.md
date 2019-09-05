@@ -13,7 +13,7 @@ Bowtie 2 is an ultrafast and memory-efficient tool for aligning sequencing reads
 The first step in the alignment of mapped reads to a reference genome is to create an index for the reference genome. This should produce 6 new files that end with .1.bt2, .2.bt2, .3.bt2, .4.bt2, .rev.1.bt2, and .rev.2.bt2.  
 `./bowtie2-build −u 10 indexes/references/reference.fq reference`
 
-The next step is to align the paired-end reads using bowtie2 (-2 option may be removed for single-end sequences). 
+The next step is to align the paired-end reads using bowtie2 (-2 option may be removed for single-end sequences).  
 `/bowtie2 -x reference_filename -1 path/filename1 -2 path/filename2 > filename.sam`
 
 The post-processing steps after alignment mapping includes the conversion of SAM files to BAM files to save memory, sort, merge, alignment , remove duplciates, call SNPs and short indel variants. BAM files and the following indices (.bai) are used to view the index of the binary aligned sequences.
