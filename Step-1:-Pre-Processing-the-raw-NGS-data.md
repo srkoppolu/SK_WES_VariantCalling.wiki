@@ -1,0 +1,3 @@
+For any NGS data analysis, the raw data control is a crucial aspect as it provides an insight of the sequence quality and helps in identifying questionable samples very early on. The ideal base quality (Phred) scores have paved the way for the best quality scores for GC content (_ca._ 50% threshold) and the nucleotide distribution across all reads.
+
+In this pipeline, FastQC (with default Phred = 20) would be used for the quality control analyses.
