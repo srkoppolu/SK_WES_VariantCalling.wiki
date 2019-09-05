@@ -7,7 +7,7 @@ The basic steps involved in this pipeline can be divided into three blocks [[sou
     * Obtain raw reads
     * [Quality Check using FastQC](https://github.com/srkoppolu/SK_WES_VariantCalling/wiki/Step-1:-Pre-Processing-the-raw-NGS-data#quality-check-using-fastqc)
     * [Alignment of mapped reads with a reference genome using Bowtie2](https://github.com/srkoppolu/SK_WES_VariantCalling/wiki/Step-1:-Pre-Processing-the-raw-NGS-data#alignment-of-mapped-reads)
-2. **Variant Discover**
+2. **Variant Discovery**
     * Convert SAM files to BAM files (using samtools)
     * Sort BAM files for faster processing
     * Index BAM files to remove unwanted alignment
