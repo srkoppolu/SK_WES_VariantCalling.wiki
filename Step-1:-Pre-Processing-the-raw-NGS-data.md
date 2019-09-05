@@ -17,18 +17,3 @@ The next step is to align the paired-end reads using bowtie2 (-2 option may be r
 `/bowtie2 -x reference_filename -1 path/filename1 -2 path/filename2 > filename.sam`
 
 The post-processing steps after alignment mapping includes the conversion of SAM files to BAM files to save memory, sort, merge, alignment , remove duplciates, call SNPs and short indel variants. BAM files and the following indices (.bai) are used to view the index of the binary aligned sequences.
-
-```
-# Convert SAM files to BAM files
-~/samtools view -bS sample1.sam > sample1.bam
-
-# Sort the BAM file 
-~/samtools sort sample1.bam sample1.sorted
-
-# Index sorted BAM files to the reference genome
-~/samtools index sample1.sorted.bam
-
-# Pileup all samples
-~/samtools mpileup -E -uf reference.fa sample1.bam > sample1.mpileup
-```
-
